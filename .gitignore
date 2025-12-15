@@ -1,0 +1,19 @@
+# Compiled class files
+*.class
+bin/
+
+# Eclipse files
+.settings/
+
+# macOS
+.DS_Store
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+
+# Other projects
+OOP-COMS/
