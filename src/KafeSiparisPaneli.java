@@ -402,13 +402,17 @@ public class KafeSiparisPaneli extends JFrame {
     }
 
     public static void main(String[] args) {
+        // UTF-8 encoding desteği için sistem özelliklerini ayarla
+        System.setProperty("file.encoding", "UTF-8");
+        System.setProperty("sun.jnu.encoding", "UTF-8");
+
         SwingUtilities.invokeLater(() -> {
             try {
                 UIManager.setLookAndFeel(UIManager.getSystemLookAndFeelClassName());
             } catch (Exception e) {
                 e.printStackTrace();
             }
-            
+
             KafeSiparisPaneli panel = new KafeSiparisPaneli();
             panel.setVisible(true);
         });
